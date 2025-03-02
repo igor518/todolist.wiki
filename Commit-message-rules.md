@@ -20,3 +20,8 @@ The commit message should reflect issue type created in the Github:
 Overall the commit message should looks like:</p> 
 <p><b>Implemented TODO-1:</b> Create project boilerplate.</p>
 <p><i> - Action 1 performed in commit and etc...</i></p>
+
+Implemented - Commit message type
+TODO-1 - issue number in github
+Create project boilerplate - issue title
+- Action 1 performed in commit and etc... - commit message description
