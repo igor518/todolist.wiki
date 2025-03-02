@@ -16,3 +16,6 @@ The commit message should reflect issue type created in the Github:
       </tr> 
    </tbody>
 </table>
+In case if some code review changes be applied the commit message should start from CR Changes. 
+Overall the commit message should looks like: 
+<b>Implemented TODO-1:</b><i>Create project boilerplate</i>
